@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Attendance Recorder\bin\Debug\Attendance Recorder.exe.config
+C:\Users\HP\source\repos\Attendance Recorder\bin\Debug\Attendance Recorder.exe
+C:\Users\HP\source\repos\Attendance Recorder\bin\Debug\Attendance Recorder.pdb
+C:\Users\HP\source\repos\Attendance Recorder\obj\Debug\Attendance Recorder.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Attendance Recorder\obj\Debug\Attendance Recorder.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Attendance Recorder\obj\Debug\Attendance Recorder.exe
+C:\Users\HP\source\repos\Attendance Recorder\obj\Debug\Attendance Recorder.pdb
